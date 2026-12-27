@@ -1,0 +1,11 @@
+{
+  "name": "astaa",
+  "displayName": "Astaa: AI Video Editor for Talking-Head Videos",
+  "version": "1.0.0",
+  "description": "Edit a video of one person talking into a vertical Reel, TikTok or YouTube Short with captions, graphics and sound. Send a Google Drive, Dropbox or OneDrive link, review the storyboard in the chat, approve it, and download the finished MP4. Needs an Astaa account; there is a free plan.",
+  "author": { "name": "Astaa", "url": "https://astaa.io", "email": "support@astaa.io" },
+  "homepage": "https://astaa.io/developers",
+  "privacyPolicyUrl": "https://astaa.io/privacy",
+  "license": "MIT",
+  "keywords": ["ai video editor", "talking head", "captions", "subtitles", "reels", "instagram reels", "tiktok", "youtube shorts", "short-form video", "storyboard"]
+}

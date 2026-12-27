@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astaa": {
+      "type": "http",
+      "url": "https://astaa.io/api/mcp"
+    }
+  }
+}
